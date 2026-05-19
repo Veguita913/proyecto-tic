@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8"> <!-- Establecer un tipo de codificación -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Para que la web se vea bien en móvil -->
+<link rel="icon" type="image/png" href="C.png">
+<title>Mi vida en 2º de Bachillerato</title>
+<link href="estilos.css" rel="stylesheet">
+<!-- Conecta el archivo CSS -->
+<script defer src="script.js"></script>
+<!-- Conecta el archivo JavaScript -->
+
+</head>
+
+<body>
+
+<label>Elige un color:</label>
+
+<input type="color" id="colorFondo">
+
+<button onclick="cambiarColor()">
+Cambiar color
+</button>
+
+<h1>Mi vida en 2º de Bachillerato</h1>
+
+<p>
+Hola, <span id="nombre">alumno</span>, bienvenido a mi página web.
+</p>
+
+<h2>Índice</h2>
+
+<ul>
+  <li><a href="#intro">Introducción</a></li>
+  <li><a href="#web">Sobre esta web</a></li>
+  <li><a href="#contenidoWeb">Contenido</a></li>
+  <li><a href="#aprendizaje">Aprendizaje</a></li>
+  <li><a href="#final">Conclusión</a></li>
+  <li><a href="#ubicacionWeb">Ubicación</a></li>
+  <li><a href="rutina.html">Rutina</a></li>
+  <li><a href="contacto.html">Contacto</a></li>
+</ul>
+
+<div class="cabecera">
+
+<img src="https://s1.ppllstatics.com/elcomercio/www/multimedia/202004/21/media/cortadas/54724469--1248x830.JPG"
+alt="Imagen de estudio" width="200">
+
+<div>
+
+<h2 id="intro">Introducción</h2>
+
+<p>
+En esta página voy a mostrar cómo es mi día a día como estudiante
+de 2º de Bachillerato. Aquí podrás ver mi rutina diaria,
+mis hábitos de estudio y cómo organizo mi tiempo durante el curso.
+</p>
+
+</div>
+
+</div>
+
+<div class="contenido">
+
+<h3>¿Qué encontrarás en esta web?</h3>
+
+<p>
+En esta web hay varias páginas donde explico mi rutina diaria,
+mis tareas y también un formulario para que puedas contactar conmigo.
+</p>
+
+<a href="rutina.html">Ir a mi rutina diaria</a>
+
+</div>
+
+<br><br>
+
+<h2 id="web">Sobre esta página web</h2>
+
+<p>
+Esta página web ha sido creada como proyecto final para la asignatura TIC.
+El objetivo es demostrar los conocimientos aprendidos durante el curso
+utilizando HTML, CSS y JavaScript.
+</p>
+
+<p>
+Durante el desarrollo del proyecto he aprendido a crear páginas enlazadas,
+usar hojas de estilo externas y añadir interactividad mediante JavaScript.
+</p>
+
+<img src="Javascript1.jpg"
+onerror="this.src='javascript2.jpg';"
+alt="Imagen de JavaScript" width="300">
+
+<br><br>
+
+<h2 id="contenidoWeb">Contenido de la web</h2>
+
+<p>
+La web está dividida en diferentes apartados para organizar mejor la información.
+Cada sección trata un tema distinto relacionado con mi vida como estudiante.
+</p>
+
+<ul>
+  <li>Página principal</li>
+  <li>Rutina diaria</li>
+  <li>Formulario de contacto</li>
+</ul>
+
+<p>
+También he añadido enlaces internos mediante un índice
+para facilitar la navegación.
+</p>
+
+<br><br>
+
+<h2 id="aprendizaje">Lo que he aprendido</h2>
+
+<p>
+Gracias a este proyecto he aprendido a estructurar una página web,
+crear tablas, formularios y aplicar estilos mediante CSS.
+</p>
+
+<p>
+Además, he utilizado JavaScript para validar formularios
+y añadir funciones interactivas.
+</p>
+
+<a href="https://www.youtube.com/watch?v=THkrcTb-ag8">
+
+<img src="css,java.jpg"
+alt="Imagen con vídeo" width="300">
+
+</a>
+
+<br><br>
+
+<h2 id="final">Conclusión</h2>
+
+<p>
+Este proyecto me ha ayudado a entender mejor cómo funcionan
+las páginas web y cómo se combinan HTML, CSS y JavaScript
+para crear sitios completos.
+</p>
+
+<br><br>
+
+<h2 id="ubicacionWeb">Mi ubicación</h2>
+
+<div class="ubicacion-box">
+
+<p>
+Pulsa el botón para mostrar tu ubicación actual.
+</p>
+
+<button onclick="obtenerUbicacion()">
+Mostrar ubicación
+</button>
+
+<p id="ubicacion"></p>
+
+</div>
+
+</body>
+</html>
